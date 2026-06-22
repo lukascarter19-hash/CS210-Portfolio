@@ -94,3 +94,17 @@ Source Code
 
 Main file included in this repository:
 Project one.cpp
+
+# CS 250 Portfolio Reflection
+
+## How do I interpret user needs and implement them into a program?
+
+I interpret user needs by gathering requirements and creating user stories. User stories help me understand software from the user's perspective and break larger requirements into manageable tasks. This helps ensure the final product provides value to the customer and meets their expectations.
+
+## How do I approach developing programs? What Agile processes do I hope to incorporate into my future development work?
+
+I approach software development using Agile principles. Throughout this course, I learned the importance of sprint planning, maintaining a product backlog, conducting sprint reviews, and participating in retrospectives. In the future, I plan to continue using user stories, iterative development, and regular feedback to improve software quality and better meet user needs.
+
+## What does it mean to be a good team member in software development?
+
+Being a good team member means communicating effectively, collaborating with others, and being willing to accept and provide constructive feedback. It also means being dependable, completing assigned work, and supporting the team's goals. Strong teamwork helps ensure successful project outcomes and continuous improvement.
